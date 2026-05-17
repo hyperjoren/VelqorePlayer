@@ -6,30 +6,30 @@ from Script import script  # Custom script file with caption & other settings
 # 🚀 Bot Session and Token Information
 SESSION = environ.get('SESSION', 'Webavbot')  # Pyrogram client session name
 
-API_ID = int(environ.get('API_ID', '21134445'))  # Telegram API ID
-API_HASH = environ.get('API_HASH', '231c18ea7273824491d6bf05425ab74e')  # Telegram API Hash
+API_ID = int(environ.get('API_ID', '34511765'))  # Telegram API ID
+API_HASH = environ.get('API_HASH', '7790bb2b2780b31327ad0ffc22b7557f')  # Telegram API Hash
 BOT_TOKEN = environ.get('BOT_TOKEN', '')  # Telegram Bot Token
 
 # 👑, Channels & Logs
-BIN_CHANNEL = int(environ.get("BIN_CHANNEL", '-1003146170668'))  # File storage channel
-LOG_CHANNEL = int(environ.get("LOG_CHANNEL", '-1003146170668'))  # General log channel
-PREMIUM_LOGS = int(environ.get("PREMIUM_LOGS", '-1003146170668'))  # Premium user actions log
-VERIFIED_LOG = int(environ.get('VERIFIED_LOG', '-1003146170668'))  # Verified user actions log
-SUPPORT_GROUP = int(environ.get("SUPPORT_GROUP", "-1003146170668"))
+BIN_CHANNEL = int(environ.get("BIN_CHANNEL", ''))  # File storage channel
+LOG_CHANNEL = int(environ.get("LOG_CHANNEL", '-1003703412578'))  # General log channel
+PREMIUM_LOGS = int(environ.get("PREMIUM_LOGS", '-1003703412578'))  # Premium user actions log
+VERIFIED_LOG = int(environ.get('VERIFIED_LOG', '-1003703412578'))  # Verified user actions log
+SUPPORT_GROUP = int(environ.get("SUPPORT_GROUP", "-1003703412578"))
 
 # add admin IDs 11111 2222 3333 and add auth channel IDs -100XXX -100XXX -100XXX
-ADMINS = list(map(int, environ.get('ADMINS', '8156708830').split()))  # List of admin user IDs
-AUTH_CHANNEL = list(map(int, environ.get("AUTH_CHANNEL", "-1003049004717").split()))  # Allowed channels for authorization
+ADMINS = list(map(int, environ.get('ADMINS', '8561142779').split()))  # List of admin user IDs
+AUTH_CHANNEL = list(map(int, environ.get("AUTH_CHANNEL", "-1003560846798").split()))  # Allowed channels for authorization
 
 # username add without @
-OWNER_USERNAME = environ.get("OWNER_USERNAME", 'xAkairo')  # Owner's username
+OWNER_USERNAME = environ.get("OWNER_USERNAME", 'ishowdrift')  # Owner's username
 BOT_USERNAME = environ.get("BOT_USERNAME", 'FileXStream_Robot')  # Bot's username
 
 # 🔗 Channel & Support Links
-CHANNEL = environ.get('CHANNEL', 'https://t.me/ThronexCodex')  # Updates channel
-SUPPORT = environ.get('SUPPORT', 'https://t.me/Thronex_Chats')  # Support group
-HOW_TO_VERIFY = environ.get('HOW_TO_VERIFY', 'https://t.me/')  # Verification guide link
-HOW_TO_OPEN = environ.get('HOW_TO_OPEN', 'https://t.me/')  # File access guide link
+CHANNEL = environ.get('CHANNEL', 'https://t.me/Velqore_official')  # Updates channel
+SUPPORT = environ.get('SUPPORT', 'https://t.me/Velqore_support')  # Support group
+HOW_TO_VERIFY = environ.get('HOW_TO_VERIFY', 'https://t.me/ishowdrift')  # Verification guide link
+HOW_TO_OPEN = environ.get('HOW_TO_OPEN', 'https://t.me/ishowdrift')  # File access guide link
 
 # ✅ Feature Toggles (True/False)
 VERIFY = environ.get("VERIFY", False)  # Enable user verification
@@ -47,7 +47,7 @@ SHORTLINK_URL = environ.get('SHORTLINK_URL', '')  # Shortener site
 SHORTLINK_API = environ.get('SHORTLINK_API', 'd73e70a35dc3877fa14afbf51fa8ec312c94780c')  # API key for shortlink
 
 # 💾 MongoDB Connection Information
-DB_URL = environ.get('DATABASE_URI', "mongodb+srv://susantxbotz:vGmf4pFy1MEijuZF@cluster0.viyjnvi.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")  # MongoDB connection URI
+DB_URL = environ.get('DATABASE_URI', "mongodb+srv://Velqore:Velqore@2026@cluster0.icwpznt.mongodb.net/?appName=Cluster0")  # MongoDB connection URI
 DB_NAME = environ.get('DATABASE_NAME', "cluster0")  # MongoDB database name
 
 # 📸 all Media (Images)
@@ -74,7 +74,7 @@ WORKERS = int(getenv('WORKERS', '4'))  # Number of async workers
 MULTI_CLIENT = False  # Enable multi-client handling (if needed)
 
 # 🔧 App/Heroku Configuration
-name = str(environ.get('name', 'filestream1'))  # Project name
+name = str(environ.get('name', ''))  # Project name
 APP_NAME = None
 if 'DYNO' in environ:
     ON_HEROKU = True
